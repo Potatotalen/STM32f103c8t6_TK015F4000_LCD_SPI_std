@@ -897,8 +897,8 @@ Image Symbol Table
     WriteData                                0x08000c95   Thumb Code    50  lcd.o(i.WriteData)
     i.draw_Bat                               0x08000cd0   Section        0  lcd.o(i.draw_Bat)
     i.main                                   0x08000dec   Section        0  main.o(i.main)
-    .constdata                               0x08000f4c   Section     2026  lcd.o(.constdata)
-    .constdata                               0x08001736   Section    32768  main.o(.constdata)
+    .constdata                               0x08000f50   Section     2026  lcd.o(.constdata)
+    .constdata                               0x0800173a   Section    32768  main.o(.constdata)
     .bss                                     0x20000000   Section       96  libspace.o(.bss)
     HEAP                                     0x20000060   Section      512  startup_stm32f10x_md.o(HEAP)
     Heap_Mem                                 0x20000060   Data         512  startup_stm32f10x_md.o(HEAP)
@@ -1079,11 +1079,11 @@ Image Symbol Table
     UsageFault_Handler                       0x08000c55   Thumb Code     4  stm32f10x_it.o(i.UsageFault_Handler)
     draw_Bat                                 0x08000cd1   Thumb Code   276  lcd.o(i.draw_Bat)
     main                                     0x08000ded   Thumb Code   238  main.o(i.main)
-    nAsciiDot                                0x08000f4c   Data        1536  lcd.o(.constdata)
-    codeGB_16                                0x0800154c   Data         490  lcd.o(.constdata)
-    gImage_icon_128x128                      0x08001736   Data       32768  main.o(.constdata)
-    Region$$Table$$Base                      0x08009738   Number         0  anon$$obj.o(Region$$Table)
-    Region$$Table$$Limit                     0x08009748   Number         0  anon$$obj.o(Region$$Table)
+    nAsciiDot                                0x08000f50   Data        1536  lcd.o(.constdata)
+    codeGB_16                                0x08001550   Data         490  lcd.o(.constdata)
+    gImage_icon_128x128                      0x0800173a   Data       32768  main.o(.constdata)
+    Region$$Table$$Base                      0x0800973c   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x0800974c   Number         0  anon$$obj.o(Region$$Table)
     __libspace_start                         0x20000000   Data          96  libspace.o(.bss)
     __temporary_stack_top$libspace           0x20000060   Data           0  libspace.o(.bss)
 
@@ -1095,9 +1095,9 @@ Memory Map of the image
 
   Image Entry point : 0x080000ed
 
-  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x00009748, Max: 0x00010000, ABSOLUTE)
+  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x0000974c, Max: 0x00010000, ABSOLUTE)
 
-    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x00009748, Max: 0x00010000, ABSOLUTE)
+    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x0000974c, Max: 0x00010000, ABSOLUTE)
 
     Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
 
@@ -1195,14 +1195,14 @@ Memory Map of the image
     0x08000c58   0x08000c58   0x0000003c   Code   RO         3270    i.WriteComm         lcd.o
     0x08000c94   0x08000c94   0x0000003c   Code   RO         3271    i.WriteData         lcd.o
     0x08000cd0   0x08000cd0   0x0000011c   Code   RO         3272    i.draw_Bat          lcd.o
-    0x08000dec   0x08000dec   0x00000160   Code   RO         3466    i.main              main.o
-    0x08000f4c   0x08000f4c   0x000007ea   Data   RO         3273    .constdata          lcd.o
-    0x08001736   0x08001736   0x00008000   Data   RO         3467    .constdata          main.o
-    0x08009736   0x08009736   0x00000002   PAD
-    0x08009738   0x08009738   0x00000010   Data   RO         3644    Region$$Table       anon$$obj.o
+    0x08000dec   0x08000dec   0x00000164   Code   RO         3466    i.main              main.o
+    0x08000f50   0x08000f50   0x000007ea   Data   RO         3273    .constdata          lcd.o
+    0x0800173a   0x0800173a   0x00008000   Data   RO         3467    .constdata          main.o
+    0x0800973a   0x0800973a   0x00000002   PAD
+    0x0800973c   0x0800973c   0x00000010   Data   RO         3644    Region$$Table       anon$$obj.o
 
 
-    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x08009748, Size: 0x00000660, Max: 0x00005000, ABSOLUTE)
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x0800974c, Size: 0x00000660, Max: 0x00005000, ABSOLUTE)
 
     Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
 
@@ -1220,9 +1220,9 @@ Image component sizes
 
          0          0          0          0          0       4500   core_cm3.o
       2018         96       2026          0          0     226705   lcd.o
-       352        114      32768          0          0        849   main.o
+       356        118      32768          0          0        849   main.o
          0          0          0          0          0     201664   misc.o
-       196         14          0          0          0        576   spi.o
+       196         14          0          0          0        580   spi.o
         64         26        236          0       1536        800   startup_stm32f10x_md.o
        286          0          0          0          0      11104   stm32f10x_gpio.o
         26          0          0          0          0       3566   stm32f10x_it.o
@@ -1231,7 +1231,7 @@ Image component sizes
        328         28          0          0          0       1749   system_stm32f10x.o
 
     ----------------------------------------------------------------------
-      3430        290      35048          0       1536     461843   Object Totals
+      3434        294      35048          0       1536     461847   Object Totals
          0          0         16          0          0          0   (incl. Generated)
          8          0          2          0          0          0   (incl. Padding)
 
@@ -1279,15 +1279,15 @@ Image component sizes
 
       Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
 
-      3680        306      35048          0       1632     460483   Grand Totals
-      3680        306      35048          0       1632     460483   ELF Image Totals
-      3680        306      35048          0          0          0   ROM Totals
+      3684        310      35048          0       1632     460487   Grand Totals
+      3684        310      35048          0       1632     460487   ELF Image Totals
+      3684        310      35048          0          0          0   ROM Totals
 
 ==============================================================================
 
-    Total RO  Size (Code + RO Data)                38728 (  37.82kB)
+    Total RO  Size (Code + RO Data)                38732 (  37.82kB)
     Total RW  Size (RW Data + ZI Data)              1632 (   1.59kB)
-    Total ROM Size (Code + RO Data + RW Data)      38728 (  37.82kB)
+    Total ROM Size (Code + RO Data + RW Data)      38732 (  37.82kB)
 
 ==============================================================================
 

@@ -4,23 +4,23 @@
 
 int main(void)
 {
-	SystemInit();       //о╣мЁЁУй╪╩╞
-	Lcd_Initialize();   //LCDЁУй╪╩╞
-	
-	Lcd_ColorBox(0,0,XSIZE_PHYS,YSIZE_PHYS,BLACK);   //х╚фалНЁДбли╚
-	
-	draw_Bat(280,10,3);//╣ГЁьм╪╠Й
-	LCD_PutString(10,0,"ж╖Ёж",YELLOW,RED,1);
+	SystemInit();       //ГЁ╩Г╩÷Е┬²Е╖▀Е▄√
+	Lcd_Initialize();   //LCDЕ┬²Е╖▀Е▄√
+
+	Lcd_ColorBox(0,0,XSIZE_PHYS,YSIZE_PHYS,BLACK);   //Е┘╗Е╠▐Е║╚Е┘┘И╩▒Х┴╡
+
+	draw_Bat(280,10,3);//Г■╣Ф╠═Е⌡╬Ф═┤
+	LCD_PutString(10,0,"ж╖Ф■╞Ф▄│",YELLOW,RED,1);
 	LCD_PutString(10,20,"www.hjrkj.com ",YELLOW,RED,1);
 	LCD_PutString(10,40,"1.54 inch SPI LCD 320x320",YELLOW,RED,0);
 	LCD_PutString(10,60,"TEL: 0755-21006150",YELLOW,RED,0);
 	LCD_PutString(10,80,"Hello world!",YELLOW,RED,0);
 	LCD_PutString(10,120,"LCD SPI mode show",YELLOW,RED,0);
 	
-	Lcd_ColorBox(50,200,20,20,YELLOW);  //╩╜р╩╦Жп║╥╫©И
+	Lcd_ColorBox(50,200,20,20,YELLOW);  //Г■╩Д╦─Д╦╙Е╟▐Ф√╧Е²≈
 	Lcd_ColorBox(100,250,20,20,YELLOW);
 
-	LCD_Fill_Pic(150,160,128, 128, gImage_icon_128x128);  //отй╬р╩уем╪ф╛
+	LCD_Fill_Pic(150,160,128, 128, gImage_icon_128x128);  //Ф≤╬Г╓╨Д╦─Е╪═Е⌡╬Г┴┤
 	
 	
 	while (1)
