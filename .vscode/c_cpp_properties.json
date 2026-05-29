@@ -3,12 +3,12 @@
         {
             "name": "Target 1",
             "includePath": [
-                "d:\\Claude-project\\2-1 STM32工程模板\\Start",
-                "d:\\Claude-project\\2-1 STM32工程模板\\User",
-                "d:\\Claude-project\\2-1 STM32工程模板\\Library",
-                "d:\\Claude-project\\2-1 STM32工程模板\\bsp",
-                "d:\\Claude-project\\2-1 STM32工程模板\\bsp\\LCD",
-                "d:\\Claude-project\\2-1 STM32工程模板\\bsp\\SPI",
+                "d:\\Claude-project\\1.5寸led移植spi\\Start",
+                "d:\\Claude-project\\1.5寸led移植spi\\User",
+                "d:\\Claude-project\\1.5寸led移植spi\\Library",
+                "d:\\Claude-project\\1.5寸led移植spi\\bsp",
+                "d:\\Claude-project\\1.5寸led移植spi\\bsp\\LCD",
+                "d:\\Claude-project\\1.5寸led移植spi\\bsp\\SPI",
                 "D:\\keil\\ARM\\ARMCC\\include",
                 "D:\\keil\\ARM\\ARMCC\\include\\rw"
             ],

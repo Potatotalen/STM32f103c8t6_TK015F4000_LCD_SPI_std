@@ -179,7 +179,7 @@ void Lcd_ColorBox(u16 xStart,u16 yStart,u16 xLong,u16 yLong,u32 Color)
 	{
 			
 		SPI_I2S_SendData(SPI2, Color>>8);while(!(SPI2->SR&0x0002));
-		SPI_I2S_SendData(SPI2, Color);
+		SPI_I2S_SendData(SPI2, Color);while(!(SPI2->SR&0x0002));
 			
 	}
 	SPI_CS(1);
@@ -211,7 +211,7 @@ void DrawPixel(u16 x, u16 y, u32 Color)
 	BlockWrite(x,x,y,y);
 	LCD_RS(1);
 	SPI_I2S_SendData(SPI2, Color>>8);while(!(SPI2->SR&0x0002));
-	SPI_I2S_SendData(SPI2, Color);
+	SPI_I2S_SendData(SPI2, Color);while(!(SPI2->SR&0x0002));
 }
 /**********画水平线**********
 x0:    水平线起始坐标
@@ -227,7 +227,7 @@ void LCD_draw_HLine(u16 x0,u16 x1,u16 y,u32 Color)
 	for(i=0;i<x1-x0+1;i++)
 		{
 			SPI_I2S_SendData(SPI2, Color>>8);while(!(SPI2->SR&0x0002));
-			SPI_I2S_SendData(SPI2, Color);
+			SPI_I2S_SendData(SPI2, Color);while(!(SPI2->SR&0x0002));
 		}
 }
 /**********画垂直线**********
@@ -244,7 +244,7 @@ void LCD_draw_VLine(u16 x,u16 y0,u16 y1,u32 Color)
 	for(i=0;i<y1-y0+1;i++)
 		{
 			SPI_I2S_SendData(SPI2, Color>>8);while(!(SPI2->SR&0x0002));
-			SPI_I2S_SendData(SPI2, Color);
+			SPI_I2S_SendData(SPI2, Color);while(!(SPI2->SR&0x0002));
 		}
 }
 /**********电池电量显示**********

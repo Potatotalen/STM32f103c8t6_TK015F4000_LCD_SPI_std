@@ -1,6 +1,4 @@
 
-
-
 #include "LCD.h"
 #include "icon_128x128.h"
 
@@ -9,7 +7,7 @@ int main(void)
 	SystemInit();       //系统初始化
 	Lcd_Initialize();   //LCD初始化
 	
-	Lcd_ColorBox(0,0,XSIZE_PHYS,YSIZE_PHYS,GREEN);   //全屏填充绿色
+	Lcd_ColorBox(0,0,XSIZE_PHYS,YSIZE_PHYS,BLACK);   //全屏填充绿色
 	
 	draw_Bat(280,10,3);//电池图标
 	LCD_PutString(10,0,"支持",YELLOW,RED,1);

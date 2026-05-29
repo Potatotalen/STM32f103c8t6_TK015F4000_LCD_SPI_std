@@ -8,11 +8,9 @@
 #define LCD_DC        GPIO_Pin_14
 #define SPI2_CS       GPIO_Pin_12
 #define SPI2_SCK      GPIO_Pin_13
-//#define SPI2_MISO     GPIO_Pin_6
+//#define SPI2_MISO     GPIO_Pin_14
 #define SPI2_MOSI     GPIO_Pin_15
 
-#define LCD_RST_PORT  GPIOD
-#define LCD_RST_PIN   GPIO_Pin_13
 #define LCD_BL_PORT   GPIOA
 #define LCD_BL_PIN    GPIO_Pin_2
 

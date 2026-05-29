@@ -3,7 +3,7 @@
 <title>Static Call Graph - [.\Objects\Project.axf]</title></head>
 <body><HR>
 <H1>Static Call Graph for image .\Objects\Project.axf</H1><HR>
-<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060528: Last Updated: Thu May 28 20:53:17 2026
+<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060528: Last Updated: Fri May 29 19:26:50 2026
 <BR><P>
 <H3>Maximum Stack Usage =        144 bytes + Unknown(Functions without stacksize, Cycles, Untraceable Function Pointers)</H3><H3>
 Call chain for Maximum Stack Depth:</H3>
@@ -414,7 +414,7 @@ Global Symbols
 <P><STRONG><a name="[a]"></a>DebugMon_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, stm32f10x_it.o(i.DebugMon_Handler))
 <BR>[Address Reference Count : 1]<UL><LI> startup_stm32f10x_md.o(RESET)
 </UL>
-<P><STRONG><a name="[4f]"></a>DrawPixel</STRONG> (Thumb, 66 bytes, Stack size 16 bytes, lcd.o(i.DrawPixel))
+<P><STRONG><a name="[4f]"></a>DrawPixel</STRONG> (Thumb, 82 bytes, Stack size 16 bytes, lcd.o(i.DrawPixel))
 <BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = DrawPixel &rArr; BlockWrite &rArr; WriteData
 </UL>
 <BR>[Calls]<UL><LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_SetBits
@@ -478,7 +478,7 @@ Global Symbols
 <BR>[Called By]<UL><LI><a href="#[5a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Lcd_Initialize
 </UL>
 
-<P><STRONG><a name="[56]"></a>LCD_draw_HLine</STRONG> (Thumb, 94 bytes, Stack size 24 bytes, lcd.o(i.LCD_draw_HLine))
+<P><STRONG><a name="[56]"></a>LCD_draw_HLine</STRONG> (Thumb, 110 bytes, Stack size 24 bytes, lcd.o(i.LCD_draw_HLine))
 <BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = LCD_draw_HLine &rArr; BlockWrite &rArr; WriteData
 </UL>
 <BR>[Calls]<UL><LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_SetBits
@@ -488,7 +488,7 @@ Global Symbols
 <BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;draw_Bat
 </UL>
 
-<P><STRONG><a name="[57]"></a>LCD_draw_VLine</STRONG> (Thumb, 94 bytes, Stack size 24 bytes, lcd.o(i.LCD_draw_VLine))
+<P><STRONG><a name="[57]"></a>LCD_draw_VLine</STRONG> (Thumb, 110 bytes, Stack size 24 bytes, lcd.o(i.LCD_draw_VLine))
 <BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = LCD_draw_VLine &rArr; BlockWrite &rArr; WriteData
 </UL>
 <BR>[Calls]<UL><LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_SetBits
@@ -498,7 +498,7 @@ Global Symbols
 <BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;draw_Bat
 </UL>
 
-<P><STRONG><a name="[58]"></a>Lcd_ColorBox</STRONG> (Thumb, 120 bytes, Stack size 32 bytes, lcd.o(i.Lcd_ColorBox))
+<P><STRONG><a name="[58]"></a>Lcd_ColorBox</STRONG> (Thumb, 136 bytes, Stack size 32 bytes, lcd.o(i.Lcd_ColorBox))
 <BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = Lcd_ColorBox &rArr; BlockWrite &rArr; WriteData
 </UL>
 <BR>[Calls]<UL><LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_SetBits
@@ -547,7 +547,7 @@ Global Symbols
 <BR><BR>[Called By]<UL><LI><a href="#[5b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SPI2_Init
 </UL>
 
-<P><STRONG><a name="[5b]"></a>SPI2_Init</STRONG> (Thumb, 200 bytes, Stack size 32 bytes, spi.o(i.SPI2_Init))
+<P><STRONG><a name="[5b]"></a>SPI2_Init</STRONG> (Thumb, 182 bytes, Stack size 32 bytes, spi.o(i.SPI2_Init))
 <BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = SPI2_Init &rArr; GPIO_Init
 </UL>
 <BR>[Calls]<UL><LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_SetBits
@@ -619,7 +619,7 @@ Global Symbols
 <BR>[Called By]<UL><LI><a href="#[43]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
 </UL>
 
-<P><STRONG><a name="[43]"></a>main</STRONG> (Thumb, 242 bytes, Stack size 16 bytes, main.o(i.main))
+<P><STRONG><a name="[43]"></a>main</STRONG> (Thumb, 238 bytes, Stack size 16 bytes, main.o(i.main))
 <BR><BR>[Stack]<UL><LI>Max Depth = 144<LI>Call Chain = main &rArr; LCD_PutString &rArr; SPILCD_ShowChar &rArr; DrawPixel &rArr; BlockWrite &rArr; WriteData
 </UL>
 <BR>[Calls]<UL><LI><a href="#[38]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SystemInit
